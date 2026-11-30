@@ -1,0 +1,29 @@
+{
+  "dataset_shape": [
+    404,
+    14
+  ],
+  "feature_columns": [
+    "crim",
+    "zn",
+    "indus",
+    "chas",
+    "nox",
+    "rm",
+    "age",
+    "dis",
+    "rad",
+    "tax",
+    "ptratio",
+    "black",
+    "lstat"
+  ],
+  "target_column": "medv",
+  "train_size": 323,
+  "test_size": 81,
+  "random_state": 42,
+  "epochs": 100,
+  "learning_rate": 0.001,
+  "test_size_ratio": 0.2,
+  "framework": "PyTorch"
+}
